@@ -45,3 +45,10 @@ The `GetFileScan` API lets you download the file
 - [ ] Create technical documentation
 - [ ] Publish a documentation website
 
+## Sample diagram
+```mermaid
+graph TD
+  A[Start] --> B{Decision}
+  B -->|Yes| C[Finish]
+  B -->|No| D[Alternate]
+```
