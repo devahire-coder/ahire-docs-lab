@@ -1,28 +1,54 @@
-# Welcome to Ahire Docs Lab
+# DevAhire TechWriter Lab
 
-Welcome to my technical documentation and learning website.
+**Technical writing. API documentation. Docs-as-Code.**
 
-This website is a collection of programming notes, technical guides, documentation examples, and learning projects.
+Welcome to my technical documentation and learning portfolio.
 
-## Explore
+DevAhire TechWriter Lab is a space where I explore, create, and showcase technical documentation using modern documentation tools and workflows.
+
+The project brings together practical documentation examples, technical guides, and hands-on learning in programming and markup languages.
+
+## Explore the Documentation
 
 ### Docs-as-Code
-Learn how documentation can be created, managed, and published using software development tools.
 
-### Programming and Markup
-Explore my learning materials for Python, HTML, XML, and Markdown.
+Explore how documentation can be created, version-controlled, reviewed, and published using software development tools.
+
+- [Introduction to Docs-as-Code](docs-as-code/introduction.md)
+- [Documentation Workflow](docs-as-code/workflow.md)
+- [Version Control](docs-as-code/version-control.md)
+
+### Markdown
+
+Learn Markdown syntax and see how it can be used to create structured, readable technical documentation.
+
+- [Markdown Guide](markdown/markdown-guide.md)
 
 ### API Documentation
-Explore documentation for a fictional Books API, including its endpoints, authentication, and error responses.
+
+Explore a practical documentation example based on the Google Books API, covering API usage and essential documentation elements.
+
+- [API Documentation Overview](api/index.md)
+- Getting Started
+- Authentication
+- Error Responses
+- API Endpoints
+- Request and Response Examples
 
 ## About This Project
 
-This website is built using:
+DevAhire TechWriter Lab is an ongoing technical writing portfolio and learning project.
 
-- Markdown
-- MkDocs
-- Material for MkDocs
-- Git and GitHub
-- GitHub Pages
+It demonstrates documentation practices using:
 
-This is an ongoing learning and portfolio project.
+- **Markdown** – Writing structured documentation
+- **MkDocs** – Generating documentation websites
+- **Material for MkDocs** – Creating a modern documentation experience
+- **Git and GitHub** – Version control and collaboration
+- **GitHub Pages** – Publishing documentation online
+
+The repository also includes learning materials for Python, HTML, XML, and Markdown.
+
+---
+
+*Built with curiosity, continuous learning, and a passion for clear technical communication.*

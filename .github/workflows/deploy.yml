@@ -1,5 +1,5 @@
 
-name: Deploy documentation
+name: Deploy DevAhire TechWriter Lab
 
 on:
   push:

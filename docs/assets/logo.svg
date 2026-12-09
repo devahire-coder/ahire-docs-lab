@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">DevAhire TechWriter Lab logo</title>
+  <desc id="desc">A white and electric-blue DA monogram with a document and code symbol on a navy rounded square.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42C7FF"/>
+      <stop offset="1" stop-color="#0875E8"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="42" fill="#071B49"/>
+  <path d="M37 64h43c37 0 61 24 61 64s-24 64-61 64H37V64zm33 28v72h10c20 0 31-13 31-36S100 92 80 92H70z" fill="#FFFFFF"/>
+  <path d="M103 181l42-116h31l-42 116h-31z" fill="url(#blue)"/>
+  <path d="M144 65h69v126h-69v-22h46V87h-46V65z" fill="url(#blue)"/>
+  <path d="M159 117l-13 13 13 13M190 117l13 13-13 13M181 111l-13 38" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M145 202h68" stroke="#42C7FF" stroke-width="7" stroke-linecap="round"/>
+</svg>
