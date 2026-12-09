@@ -52,3 +52,39 @@ graph TD
   B -->|Yes| C[Finish]
   B -->|No| D[Alternate]
 ```
+
+## Nested Lists
+
+A nested list is a list inside another list.
+
+```markdown
+- User Documentation
+  - User Guide
+  - Installation Guide
+  - Troubleshooting Guide
+
+- Developer Documentation
+  - API Reference
+  - Architecture Guide
+  - Integration Guide
+```
+
+## Blockquotes
+
+Use the greater-than symbol (`>`) to create a blockquote.
+
+```markdown
+> Documentation is an essential part of software development.
+```
+
+## Nested Blockquotes
+
+> Documentation is an essential part of software development.
+>
+> This is the main quotation.
+>
+> > This is a nested quotation.
+
+## Images in Markdown
+
+![Screenshot of my GitHub repository](images/github-repository.png)
