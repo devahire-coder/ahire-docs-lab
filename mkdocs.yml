@@ -28,6 +28,6 @@ nav:
       - Authentication: api/authentication.md
       - Errors: api/errors.md
       - Endpoints:
-          - Get Books: api/endpoints/get-books.md
-          - Create Book: api/endpoints/create-book.md
-
+          - Search for Books: api/endpoints/search-books.md
+          - Retrieve a Book: api/endpoints/retrieve-book.md
+      - Request and Response Examples: api/request-and-response-examples.md
