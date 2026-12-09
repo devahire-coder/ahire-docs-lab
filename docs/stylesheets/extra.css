@@ -1,0 +1,21 @@
+/* Remove all spacing around the header logo */
+.md-header__button.md-logo {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Control the visible logo size */
+.md-header__button.md-logo img {
+    display: block;
+    height: 65px;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Remove extra spacing around the header contents */
+.md-header__inner {
+    padding-top: 0;
+    padding-bottom: 0;
+}

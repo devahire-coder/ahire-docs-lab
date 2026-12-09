@@ -7,7 +7,7 @@ repo_url: https://github.com/devahire-coder/devahire-techwriter-lab
 
 theme:
   name: material
-  logo: assets/logo.svg
+  logo: assets/logo.png
   favicon: assets/favicon.svg
   palette:
     - scheme: default
@@ -37,3 +37,6 @@ nav:
           - Search for Books: api/endpoints/search-books.md
           - Retrieve a Book: api/endpoints/retrieve-book.md
       - Request and Response Examples: api/request-and-response-examples.md
+
+extra_css:
+  - stylesheets/extra.css
