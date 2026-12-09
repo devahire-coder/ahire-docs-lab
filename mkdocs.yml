@@ -1,9 +1,9 @@
 
 site_name: DevAhire TechWriter Lab
 site_description: A technical documentation and learning portfolio
-site_url: https://devahire-coder.github.io/ahire-docs-lab/
+site_url: https://devahire-coder.github.io/devahire-techwriter-lab/
 
-repo_url: https://github.com/devahire-coder/ahire-docs-lab
+repo_url: https://github.com/devahire-coder/devahire-techwriter-lab
 
 theme:
   name: material
